@@ -1,0 +1,20 @@
+# Modelos treinados (gerados pelo notebook)
+*.pth
+*.pt
+
+# Dataset baixado / organizado
+dataset/
+data/
+
+# Gradio
+.gradio/
+flagged/
+
+# Segredos
+.env
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
